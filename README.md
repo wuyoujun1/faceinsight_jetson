@@ -1,0 +1,2 @@
+# faceinsight_jetson
+在jetson部署简单的人脸识别项目
